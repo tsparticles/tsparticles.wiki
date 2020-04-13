@@ -9,3 +9,7 @@
 ## Options
 
 [Check out all the available options](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
+
+### Sample config
+
+[Checkout a sample config, ready to use](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
