@@ -39,7 +39,7 @@
 | `events.onHover.enable`                   | `boolean`               | `true` / `false`                                                                             |
 | `events.onHover.mode`                     | `string` <br /> `array` | `"grab"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"connect"` <br /> `["grab", "bubble"]` | the array enables all the specified modes |
 | `events.onClick.enable`                   | `boolean`               | `true` / `false`                                                                             |
-| `events.onClick.mode`                     | `string` <br /> `array` | `"push"` <br /> `"remove"` <br /> `"bubble"` <br /> `"repulse"` <br /> `["push", "repulse"]` | the array enables all the specified modes |
+| `events.onClick.mode`                     | `string` <br /> `array` | `"push"` <br /> `"remove"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"emitter"` <br /> `["push", "repulse"]` | the array enables all the specified modes |
 | `events.onDiv.enable`                     | `boolean`               | `true` / `false`                                                                             |
 | `events.onDiv.mode`                       | `string` <br /> `array` | `"repulse"` <br /> `["repulse"]`                                                             | the array enables all the specified modes |
 | `events.onDiv.elementId`                  | `string`                | `repulse-div`                                                                                | replaces the old `el` property            |
@@ -56,6 +56,7 @@
 | `events.modes.repulse.duration`           | `number`                | `1.2`                                                                                        | seconds                                   |
 | `events.modes.push.quantity`              | `number`                | `4`                                                                                          |
 | `events.modes.remove.quantity`            | `number`                | `4`                                                                                          |
+| `events.modes.emitter`           | `object` / `array`                |  | See `Emitter` documentation below
 
 ## Particles
 
@@ -129,7 +130,8 @@
 | life.duration | `number`    | `5`                                                                                                                                                                | The emitter life duration, in seconds                                       |
 | life.delay    | `number`    | `0.1`                                                                                                                                                              | The emitter delay between any appearance                                    |
 | particles     | `object`    |                                                                                                                                                                    | See Particles options above                                                 |
-| position      | `object`    | `{ "x": 50, "y": 50 }`                                                                                                                                             | The position specified is not absolute, it will be used as a percent value. |
+| position      | `object`    | `{ "x": 50, "y": 50 }`                                                                                                                                             | The position specified is not absolute, it will be used as a percent value of the canvas size. |
+| size      | `object`    | `{ "width": 100, "height": 10 }`                                                                                                                                             | The size specified is not absolute, it will be used as a percent value of the canvas size. |
 | rate.quantity | `number`    | `1`                                                                                                                                                                | The particles generated everytime the rate event occurs                     |
 | rate.delay    | `number`    | `0.1`                                                                                                                                                              | The rate event event delay time, in seconds                                 |
 
