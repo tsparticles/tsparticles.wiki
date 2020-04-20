@@ -6,6 +6,10 @@
 
 [How to create a tsParticles plugin](https://github.com/matteobruni/tsparticles/wiki/Create-a-tsParticles-Plugin)
 
+## Main Container class
+
+[Particles Container class](https://github.com/matteobruni/tsparticles/wiki/Particles-Container-class)
+
 ## Options
 
 [Check out all the available options](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
