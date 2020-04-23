@@ -32,6 +32,36 @@
 | `cover.value`   | HEX (`string`) <br /> RGB (`object`) <br /> HSL (`object`) <br /> random (`string`) | `"#0d47a1"` <br /> `{r:182, g:25, b:36}` <br /> `{h:356, s:76, l:41}` <br /> `"random"` |
 | `cover.opacity` | `number`                                                                            | `0...1`                                                                                 |
 
+## Black Holes
+
+This feature will be available in version 1.13.0
+
+| key                      | option type                                                                         | example                                                                                 | notes                                                                                          |
+| ------------------------ | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `draw.lineColor`         | HEX (`string`) <br /> RGB (`object`) <br /> HSL (`object`) <br /> random (`string`) | `"#0d47a1"` <br /> `{r:182, g:25, b:36}` <br /> `{h:356, s:76, l:41}` <br /> `"random"` |
+| position                 | `object`                                                                            | `{ "x": 50, "y": 50 }`                                                                  | The position specified is not absolute, it will be used as a percent value of the canvas size. |
+| size.limit               | `number`                                                                            | `100`                                                                                   | The black hole max radius, this value is optional                                              |
+| size.value               | `number`                                                                            | `50`                                                                                    | The black hole radius                                                                          |
+| size.random              | `boolean` / `object`                                                                | `true` / `false`                                                                        | If boolean it randomize the black hole size from 0 to size.value                               |
+| size.random.enable       | `boolean`                                                                           | `true` / `false`                                                                        | This is the alternative to pure boolean value                                                  |
+| size.random.minimumValue | `number`                                                                            | `10`                                                                                    | This is the minimum value used in random values                                                |
+
+## Emitters
+
+This feature will be available in version 1.13.0
+
+| key           | option type | example                                                                                                                                                            | notes                                                                                          |
+| ------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| direction     | `string`    | `"none"` <br /> `"top"` <br /> `"top-right"` <br /> `"right"` <br /> `"bottom-right"` <br /> `"bottom"` <br /> `"bottom-left"` <br /> `"left"` <br /> `"top-left"` | The generated particles direction                                                              |
+| life.count    | `number`    | `1`                                                                                                                                                                | The emitter number of times will appear                                                        |
+| life.duration | `number`    | `5`                                                                                                                                                                | The emitter life duration, in seconds                                                          |
+| life.delay    | `number`    | `0.1`                                                                                                                                                              | The emitter delay between any appearance                                                       |
+| particles     | `object`    |                                                                                                                                                                    | See Particles options above                                                                    |
+| position      | `object`    | `{ "x": 50, "y": 50 }`                                                                                                                                             | The position specified is not absolute, it will be used as a percent value of the canvas size. |
+| size          | `object`    | `{ "width": 100, "height": 10 }`                                                                                                                                   | The size specified is not absolute, it will be used as a percent value of the canvas size.     |
+| rate.quantity | `number`    | `1`                                                                                                                                                                | The particles generated everytime the rate event occurs                                        |
+| rate.delay    | `number`    | `0.1`                                                                                                                                                              | The rate event event delay time, in seconds                                                    |
+
 ## Interactivity
 
 | key                                       | option type             | example                                                                                                         | notes                                     |
@@ -121,36 +151,6 @@
 | `type`           | `string`                                                                            | `none` <br /> `inside` <br /> `outside` <br /> `inline`                                 |
 | `move.radius`    | `number`                                                                            | `10`                                                                                    |
 | `url`            | `string`                                                                            | `demo/svg/deer.svg`                                                                     | this file will be downloaded with an ajax request, if it won't load you have some **XSS** issues |
-
-## Emitters
-
-This feature will be available in version 1.13.0
-
-| key           | option type | example                                                                                                                                                            | notes                                                                                          |
-| ------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| direction     | `string`    | `"none"` <br /> `"top"` <br /> `"top-right"` <br /> `"right"` <br /> `"bottom-right"` <br /> `"bottom"` <br /> `"bottom-left"` <br /> `"left"` <br /> `"top-left"` | The generated particles direction                                                              |
-| life.count    | `number`    | `1`                                                                                                                                                                | The emitter number of times will appear                                                        |
-| life.duration | `number`    | `5`                                                                                                                                                                | The emitter life duration, in seconds                                                          |
-| life.delay    | `number`    | `0.1`                                                                                                                                                              | The emitter delay between any appearance                                                       |
-| particles     | `object`    |                                                                                                                                                                    | See Particles options above                                                                    |
-| position      | `object`    | `{ "x": 50, "y": 50 }`                                                                                                                                             | The position specified is not absolute, it will be used as a percent value of the canvas size. |
-| size          | `object`    | `{ "width": 100, "height": 10 }`                                                                                                                                   | The size specified is not absolute, it will be used as a percent value of the canvas size.     |
-| rate.quantity | `number`    | `1`                                                                                                                                                                | The particles generated everytime the rate event occurs                                        |
-| rate.delay    | `number`    | `0.1`                                                                                                                                                              | The rate event event delay time, in seconds                                                    |
-
-## Black Holes
-
-This feature will be available in version 1.13.0
-
-| key                      | option type                                                                         | example                                                                                 | notes                                                                                          |
-| ------------------------ | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| `draw.lineColor`         | HEX (`string`) <br /> RGB (`object`) <br /> HSL (`object`) <br /> random (`string`) | `"#0d47a1"` <br /> `{r:182, g:25, b:36}` <br /> `{h:356, s:76, l:41}` <br /> `"random"` |
-| position                 | `object`                                                                            | `{ "x": 50, "y": 50 }`                                                                  | The position specified is not absolute, it will be used as a percent value of the canvas size. |
-| size.limit               | `number`                                                                            | `100`                                                                                   | The black hole max radius, this value is optional                                              |
-| size.value               | `number`                                                                            | `50`                                                                                    | The black hole radius                                                                          |
-| size.random              | `boolean` / `object`                                                                | `true` / `false`                                                                        | If boolean it randomize the black hole size from 0 to size.value                               |
-| size.random.enable       | `boolean`                                                                           | `true` / `false`                                                                        | This is the alternative to pure boolean value                                                  |
-| size.random.minimumValue | `number`                                                                            | `10`                                                                                    | This is the minimum value used in random values                                                |
 
 ## Shape
 
