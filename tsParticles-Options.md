@@ -6,7 +6,7 @@
 | `background`     | `object`                |                                         | See Background options below                                                                                                                                                                           |
 | `backgroundMask` | `object`                |                                         | See Background Mask options below                                                                                                                                                                      |
 | `detectRetina`   | `boolean`               | `true` / `false`                        | replaces the old `retina_detect` property                                                                                                                                                              |
-| `emitter`        | `object` / `array`      |                                         | See Emitter options below, available from version 1.13.0                                                                                                                                               |
+| `emitter`        | `object` / `array`      |                                         | See Emitter options below                                                                                                                                               |
 | `fpsLimit`       | `number`                | `30`                                    | _defaults to `30`_, replaces the old `fps_limit` property                                                                                                                                              |
 | `interactivity`  | `object`                |                                         | See Interactivity options below                                                                                                                                                                        |
 | `particles`      | `object`                |                                         | See Particles options below                                                                                                                                                                            |
@@ -14,8 +14,6 @@
 | `preset`         | `string` <br /> `array` | `"basic"` <br /> `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
 
 ## Absorbers
-
-This feature will be available in version 1.13.0
 
 | key                        | option type                                                                         | example                                                                                 | notes                                                                                          |
 | -------------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
@@ -47,9 +45,6 @@ This feature will be available in version 1.13.0
 | `cover.opacity` | `number`                                                                            | `0...1`                                                                                 |
 
 ## Emitters
-
-This feature will be available in version 1.13.0
-
 | key           | option type | example                                                                                                                                                            | notes                                                                                          |
 | ------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
 | direction     | `string`    | `"none"` <br /> `"top"` <br /> `"top-right"` <br /> `"right"` <br /> `"bottom-right"` <br /> `"bottom"` <br /> `"bottom-left"` <br /> `"left"` <br /> `"top-left"` | The generated particles direction                                                              |
