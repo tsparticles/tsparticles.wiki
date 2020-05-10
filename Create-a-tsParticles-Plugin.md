@@ -36,11 +36,11 @@ tsParticles.addShape("spiral", function (context, particle, radius, opacity) {
 });
 ```
 
-If you prefere using classes you can, `IShapeDrawer` interface can be implemented in your code or at least a class with a method `draw(context, particle, radius)` in it. You can find a sample below.
+If you prefere using classes you can, `IShapeDrawer` interface can be implemented in your code or at least a class with four method `draw(context, particle, radius, opacity, delta)`, `init(container)`, `afterEffect(context, particle, radius, opacity, delta)`, `destroy(container)` in it. You can find a sample below.
 
 ```javascript
 class SpiralDrawer {
-  draw(context, particle, radius, opacity) {
+  draw(context, particle, radius, opacity, delta) {
     const shapeData = particle.shapeData;
     const realWidth = (radius - shapeData.innerRadius) / shapeData.lineSpacing;
 
@@ -62,6 +62,31 @@ class SpiralDrawer {
 // parameters: shape name, drawer class
 tsParticles.addShape("spiral", new SpiralDrawer());
 ```
+
+#### Bubble Sample (with after effect)
+
+_bubble.js_ - The custom shape script
+
+```javascript
+tsParticles.addShape(
+    "bubble",
+    function (context, particle, radius) { // drawing function
+        context.arc(0, 0, radius, 0, Math.PI * 2, false);
+    },
+    undefined, // init function is not required
+    function (context, particle, radius) { // after effect function
+        context.save();
+        context.beginPath();
+        context.arc(radius / 3, -radius / 3, radius / 3, 0, Math.PI * 2, false);
+        context.closePath();
+        context.fillStyle = "#fff9";
+        context.fill();
+        context.restore();
+    }
+);
+```
+
+### Config
 
 _config.json_ - The config section to add to your config or in your plugin readme to teach others on how to use it.
 
