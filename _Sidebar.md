@@ -18,6 +18,7 @@
     - [**Particles**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles)
         - [**Color**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Color)
         - [**Links**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Links)
+        - [**Move**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Move)
         - [**Number**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Number)
         - [**Rotate**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Rotate)
         - [**Opacity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Opacity)
