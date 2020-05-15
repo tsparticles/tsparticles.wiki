@@ -16,6 +16,7 @@
     - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
     - [**Interactivity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity)
     - [**Particles**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles)
+        - [**Number**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Number)
         - [**Shape**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Shape)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
