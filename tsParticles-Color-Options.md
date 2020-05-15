@@ -94,3 +94,9 @@ color: {
 *if `rgb` and `hsl` properties are set together only `rgb` will be used*
 
 ---
+
+## Multiple colors
+
+Every `color.value` property accepts a mixed array of its values, but be careful, the color will be random picked.
+
+For some objects this behavior will work fine, other objects like `links` are runtime generated and will have a different color every frame.
