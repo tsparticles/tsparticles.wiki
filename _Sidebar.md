@@ -14,6 +14,7 @@
     - [**Background**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background)
     - [**Background Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background-Mask)
     - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
+    - [**Infection**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Infection)
     - [**Interactivity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity)
     - [**Particles**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles)
         - [**Color**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Color)
