@@ -11,4 +11,4 @@
 
 # Plugins
 
-- [**Plugins](https://github.com/matteobruni/tsparticles/wiki/Create-a-tsParticles-Plugin)
+- [**Plugins**](https://github.com/matteobruni/tsparticles/wiki/Create-a-tsParticles-Plugin)
