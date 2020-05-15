@@ -10,6 +10,7 @@
 ## Options
 
 - [**Main Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
+    - [**Absorbers Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
 ---
