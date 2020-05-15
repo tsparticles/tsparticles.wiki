@@ -9,6 +9,7 @@
 
 ## Options
 
+- [**Main Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
 ---
