@@ -25,6 +25,7 @@
         - [**Shape**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Shape)
         - [**Size**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Size)
         - [**Stroke**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Stroke)
+        - [**Twinkle**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Twinkle)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
