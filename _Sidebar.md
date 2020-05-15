@@ -20,6 +20,7 @@
         - [**Rotate**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Rotate)
         - [**Opacity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Opacity)
         - [**Shape**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Shape)
+        - [**Size**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Size)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
