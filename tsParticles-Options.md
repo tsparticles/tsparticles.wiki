@@ -12,6 +12,4 @@
 | `particles`      | `object`                |                                         | See Particles options [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles)                                                                                            |
 | `pauseOnBlur`    | `boolean`               | `true` / `false`                        | pauses the animations when the page isn't on foreground                                                                                                                                                |
 | `polygonMask`    | `object`                |                                         | See Particles options [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)                                                                                         |
-| `preset`         | `string` 
- `array` | `"basic"` 
- `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
+| `preset`         | `string` / `array` | `"basic"`<br /> `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
