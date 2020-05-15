@@ -12,7 +12,7 @@
 
 | key | option type | example | notes |
 | --- | --- | --- | --- |
-| `color` | HEX (`string`) <br /> RGB (`object`) <br /> HSL (`object`) <br /> random (`string`) | `"#0d47a1"` <br /> `{r:182, g:25, b:36}` <br /> `{h:356, s:76, l:41}` <br /> `"random"` | |
+| `color` | `color object` | | This `color` object is the same described [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Color-Options) |
 | `radius` | `number` | `1` | an outer radius for spreading the infection without touch |
 | `rate` | `number` | `1` | chances of infecting other particles |
 | `duration` | `number` | `1` | how many seconds does the stage should last |
