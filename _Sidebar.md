@@ -7,6 +7,10 @@
 
 - [**Particles Container class**](https://github.com/matteobruni/tsparticles/wiki/Particles-Container-class)
 
+## Options
+
+- [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
+
 ---
 
 # Plugins
