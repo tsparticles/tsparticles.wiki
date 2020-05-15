@@ -13,20 +13,6 @@
 | `pauseOnBlur`    | `boolean`               | `true` / `false`                        | pauses the animations when the page isn't on foreground                                                                                                                                                |
 | `preset`         | `string` <br /> `array` | `"basic"` <br /> `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
 
-## Emitters
-
-| key             | option type | example                                                                                                                                                            | notes                                                                                          |
-| --------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| `direction`     | `string`    | `"none"` <br /> `"top"` <br /> `"top-right"` <br /> `"right"` <br /> `"bottom-right"` <br /> `"bottom"` <br /> `"bottom-left"` <br /> `"left"` <br /> `"top-left"` | The generated particles direction                                                              |
-| `life.count`    | `number`    | `1`                                                                                                                                                                | The emitter number of times will appear                                                        |
-| `life.duration` | `number`    | `5`                                                                                                                                                                | The emitter life duration, in seconds                                                          |
-| `life.delay`    | `number`    | `0.1`                                                                                                                                                              | The emitter delay between any appearance                                                       |
-| `particles`     | `object`    |                                                                                                                                                                    | See Particles options above                                                                    |
-| `position`      | `object`    | `{ "x": 50, "y": 50 }`                                                                                                                                             | The position specified is not absolute, it will be used as a percent value of the canvas size. |
-| `size`          | `object`    | `{ "width": 100, "height": 10 }`                                                                                                                                   | The size specified is not absolute, it will be used as a percent value of the canvas size.     |
-| `rate.quantity` | `number`    | `1`                                                                                                                                                                | The particles generated everytime the rate event occurs                                        |
-| `rate.delay`    | `number`    | `0.1`                                                                                                                                                              | The rate event event delay time, in seconds                                                    |
-
 ## Interactivity
 
 | key                                       | option type             | example                                                                                                         | notes                                     |
