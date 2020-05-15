@@ -12,6 +12,7 @@
 - [**Main Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
     - [**Absorbers Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
     - [**Background Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background)
+    - [**Background Mask Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background-Mask)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
 ---
