@@ -1,6 +1,6 @@
 # Colors
 
-**tsParticles** colors can have a lot of values and every color, except for [particles options](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Color), in options can accept all of these values.
+**tsParticles** colors can have a lot of values and every color (except [particles color](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Color)) in options can accept all of these values.
 
 All `color` properties accepts `string`s and `object`s. The color `object` has a single property: `value`.
 
