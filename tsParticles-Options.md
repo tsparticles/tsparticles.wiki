@@ -13,14 +13,6 @@
 | `pauseOnBlur`    | `boolean`               | `true` / `false`                        | pauses the animations when the page isn't on foreground                                                                                                                                                |
 | `preset`         | `string` <br /> `array` | `"basic"` <br /> `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
 
-## Background Mask
-
-| key             | option type                                                                         | example                                                                                 | notes |
-| --------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ----- |
-| `enable`        | `boolean`                                                                           | `true` / `false`                                                                        |
-| `cover.value`   | HEX (`string`) <br /> RGB (`object`) <br /> HSL (`object`) <br /> random (`string`) | `"#0d47a1"` <br /> `{r:182, g:25, b:36}` <br /> `{h:356, s:76, l:41}` <br /> `"random"` |
-| `cover.opacity` | `number`                                                                            | `0...1`                                                                                 |
-
 ## Emitters
 
 | key             | option type | example                                                                                                                                                            | notes                                                                                          |
