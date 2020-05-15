@@ -17,6 +17,7 @@
     - [**Interactivity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity)
     - [**Particles**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles)
         - [**Number**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Number)
+        - [**Rotate**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Rotate)
         - [**Opacity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Opacity)
         - [**Shape**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Shape)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
