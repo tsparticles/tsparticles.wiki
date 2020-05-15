@@ -10,10 +10,11 @@
 ## Options
 
 - [**Main Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
-    - [**Absorbers Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
-    - [**Background Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background)
-    - [**Background Mask Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background-Mask)
-    - [**Emitters Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
+    - [**Absorbers**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
+    - [**Background**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background)
+    - [**Background Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background-Mask)
+    - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
+    - [**Interactivity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity)
 - [**Sample Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
 ---
