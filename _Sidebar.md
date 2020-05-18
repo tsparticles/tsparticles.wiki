@@ -10,10 +10,8 @@
 ## Options
 
 - [**Main Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
-    - [**Absorbers**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
     - [**Background**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background)
     - [**Background Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Background-Mask)
-    - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
     - [**Infection**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Infection)
     - [**Interactivity**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity)
         - [**Events**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity-Events)
@@ -29,6 +27,9 @@
         - [**Size**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Size)
         - [**Stroke**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Stroke)
         - [**Twinkle**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Twinkle)
+- [**Plugins Options**] (these options are not used in slim bundle)
+    - [**Absorbers**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
+    - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
 - [**Color Options**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Color-Options)
 - [**Sample Config**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
