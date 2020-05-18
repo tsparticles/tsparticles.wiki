@@ -2,11 +2,29 @@
 
 | key                                       | option type             | example                                                                                                         | notes                                     |
 | ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
-| `events.onHover.enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
-| `events.onHover.mode`                     | `string` <br /> `array` | `"grab"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"connect"` <br /> `["grab", "bubble"]`                    | the array enables all the specified modes |
-| `events.onClick.enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
-| `events.onClick.mode`                     | `string` <br /> `array` | `"push"` <br /> `"remove"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"emitter"` <br /> `["push", "repulse"]` | the array enables all the specified modes |
-| `events.onDiv.enable`                     | `boolean`               | `true` / `false`                                                                                                |                                           |
-| `events.onDiv.mode`                       | `string` <br /> `array` | `"repulse"` <br /> `["repulse"]`                                                                                | the array enables all the specified modes |
-| `events.onDiv.elementId`                  | `string`                | `repulse-div`                                                                                                   | replaces the old `el` property            |
+| `onHover` | `object` | | See onHover documentation [below]()
+| `onClick` | `object` | | See onClick documentation [below]()
+| `onDiv` | `object` | | See onDiv documentation [below]()
 | `events.resize`                           | `boolean`               | `true` / `false`                                                                                                |                                           |
+
+## On Click Event
+
+| key                                       | option type             | example                                                                                                         | notes                                     |
+| ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
+| `enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `mode`                     | `string` <br /> `array` | `"push"` <br /> `"remove"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"emitter"` <br /> `"absorber"` | | `"emitter"` and `"absorber"` are not used by slim bundle
+
+## On Div "Event"
+
+| key                                       | option type             | example                                                                                                         | notes                                     |
+| ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
+| `enable`                     | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `mode`                       | `string` | `"repulse"`                                                                                | |
+| `elementId`                  | `string`                | `repulse-div`                                                                                                   | replaces the old `el` property            |
+
+## On Hover Event
+
+| key                                       | option type             | example                                                                                                         | notes                                     |
+| ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
+| `enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `mode`                     | `string` <br /> `array` | `"grab"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"connect"` <br /> `["grab", "bubble"]`                    | the array enables all the specified modes |
