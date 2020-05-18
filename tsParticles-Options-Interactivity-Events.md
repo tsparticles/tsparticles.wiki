@@ -1,0 +1,12 @@
+# Interactivity Events
+
+| key                                       | option type             | example                                                                                                         | notes                                     |
+| ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
+| `events.onHover.enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `events.onHover.mode`                     | `string` <br /> `array` | `"grab"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"connect"` <br /> `["grab", "bubble"]`                    | the array enables all the specified modes |
+| `events.onClick.enable`                   | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `events.onClick.mode`                     | `string` <br /> `array` | `"push"` <br /> `"remove"` <br /> `"bubble"` <br /> `"repulse"` <br /> `"emitter"` <br /> `["push", "repulse"]` | the array enables all the specified modes |
+| `events.onDiv.enable`                     | `boolean`               | `true` / `false`                                                                                                |                                           |
+| `events.onDiv.mode`                       | `string` <br /> `array` | `"repulse"` <br /> `["repulse"]`                                                                                | the array enables all the specified modes |
+| `events.onDiv.elementId`                  | `string`                | `repulse-div`                                                                                                   | replaces the old `el` property            |
+| `events.resize`                           | `boolean`               | `true` / `false`                                                                                                |                                           |
