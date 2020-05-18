@@ -27,7 +27,7 @@
         - [**Size**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Size)
         - [**Stroke**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Stroke)
         - [**Twinkle**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Twinkle)
-- [**Plugins Options**] (these options are not used in slim bundle)
+- **Plugins Options** (these options are not used in slim bundle)
     - [**Absorbers**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Absorbers)
     - [**Emitters**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Emitters)
     - [**Polygon Mask**](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Polygon-Mask)
