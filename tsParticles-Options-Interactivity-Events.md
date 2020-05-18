@@ -4,7 +4,7 @@
 | ----------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------- 
 | `onHover` | `object` | | See onHover documentation [below]()
 | `onClick` | `object` | | See onClick documentation [below]()
-| `onDiv` | `object` | | See onDiv documentation [below]()
+| `onDiv` | `object` | | See onDiv documentation [below](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Interactivity-Events#on-hover-event)
 | `events.resize`                           | `boolean`               | `true` / `false`                                                                                                |                                           |
 
 ## On Click Event
