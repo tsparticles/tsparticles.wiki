@@ -12,7 +12,9 @@
 | `pauseOnBlur`    | `boolean`               | `true` / `false`                        | pauses the animations when the page isn't on foreground                                                                                                                                                |
 | `preset`         | `string` / `array` | `"basic"`<br /> `[ "basic", "60fps" ]` | You can use this property to load one or more presets for focusing on important properties and not all config. You can find presets on `npm` [here](https://www.npmjs.com/search?q=tsparticles-preset) |
 
-## Plugins (these options are not available in slim bundle)
+## Plugins
+
+These options are not used by slim bundle
 
 | property         | option type             | example                                 | notes                                                                                                                                                                                                  |
 | ---------------- | ----------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
