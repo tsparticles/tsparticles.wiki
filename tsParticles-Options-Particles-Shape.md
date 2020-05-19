@@ -29,17 +29,20 @@ All the shapes have in common these properties
 
 Below you'll find the options of some shape types that need additional properties, you can add to the object below the 3 properties above.
 
-### Polygon / Star
+### Polygon
 
 ```javascript
 polygon: {
-  sides: 5; // the number of sides of the polygon
+  sides: 5 // the number of sides of the polygon
 }
 ```
 
+### Star
+
 ```javascript
 star: {
-  sides: 5; // the number of sides of the polygon
+  sides: 5, // the number of sides of the star
+  inset: 2 // the inset length, 2 is the default and an acceptable value
 }
 ```
 
