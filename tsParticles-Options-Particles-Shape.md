@@ -64,5 +64,6 @@ image: {
     src: "http://mywebsite.com/assets/img/image.png", // any path or url to your image that will be used as a particle
     width: 100, // the pixel width of the image, you can use any value, the image will be scaled
     height: 100 // the pixel height of the image, you can use any value, the image will be scaled
+    replaceColor: false // if true and the image type is SVG, it will replace all the colors with the particle color
 }
 ```
