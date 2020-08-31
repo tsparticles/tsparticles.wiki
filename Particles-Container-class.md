@@ -27,4 +27,4 @@ Otherwise you can retrieve any loaded instance using `tsParticles.dom()` or `tsP
 `stop()`: Stops the container, it's different than `pause()`, this will clean up what need to be reloaded.
 `refresh()`: Restarts the container, just a `stop()`/`start()` shortcut.
 
-For more informations use the [docs](https://particles.matteobruni.it/docs/)
+For more informations use the [docs](https://particles.js.org/)
