@@ -9,6 +9,6 @@
 | `rotate`     | `object`    | See Particles Rotate documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Rotate)     |
 | `size`       | `object`    | See Particles Size documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Size)         |
 | `stroke`     | `object`    | See Particles Stroke documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Stroke)     |
-| `lineLinked` | `object`    | See Particles Line Linked documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Links) |
+| `links` | `object`    | See Particles Links documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Links) |
 | `move`       | `object`    | See Particles Move documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Move)         |
 | `twinkle`    | `object`    | See Particles Twinkle documentation [here](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options-Particles-Twinkle)   |
