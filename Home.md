@@ -1,27 +1,9 @@
-# Welcome to the tsParticles wiki!
+# The Wiki has moved!
 
-[Check out the guide to migrate from Particles.js to this library](https://github.com/matteobruni/tsparticles/wiki/Migrating-from-Particles.js)
+All the tsParticles wiki has been migrated to the documentation website that can be easily updated and maintained.
 
-## Plugins
+You can find all the documentation and wiki here
 
-[How to create a tsParticles plugin](https://github.com/matteobruni/tsparticles/wiki/Create-a-tsParticles-Plugin)
-
-## Main Container class
-
-[Particles Container class](https://github.com/matteobruni/tsparticles/wiki/Particles-Container-class)
-
-## Options
-
-[Check out all the available options](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Options)
-
-### Sample config
-
-[Check out a sample config, ready to use](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
-
-## Demo Page
-
-<https://particles.matteobruni.it>
-
-### API Documentation
+[![preview](https://media.giphy.com/media/giXXSQoWhbEJQ9ZG5Y/giphy.gif)](https://particles.js.org)
 
 <https://particles.js.org>
