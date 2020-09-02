@@ -16,7 +16,7 @@
 
 ### Sample config
 
-[Checkout a sample config, ready to use](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
+[Check out a sample config, ready to use](https://github.com/matteobruni/tsparticles/wiki/tsParticles-Sample-Config)
 
 ## Demo Page
 
