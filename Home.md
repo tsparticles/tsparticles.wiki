@@ -24,4 +24,4 @@
 
 ### API Documentation
 
-<https://particles.matteobruni.it/docs>
+<https://particles.js.org>
