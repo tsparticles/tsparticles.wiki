@@ -6,4 +6,4 @@ You can find all the documentation and wiki here
 
 [![preview](https://media.giphy.com/media/giXXSQoWhbEJQ9ZG5Y/giphy.gif)](https://particles.js.org)
 
-<https://particles.js.org>
+**<https://particles.js.org>**
