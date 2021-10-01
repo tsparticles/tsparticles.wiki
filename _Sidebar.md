@@ -1,7 +1,9 @@
 **Website**
+
 [Official Website](https://particles.js.org)
 
 **Docs**
+
 [Docs](https://particles.js.org/docs)
 
 **Social**
