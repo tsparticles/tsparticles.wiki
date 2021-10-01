@@ -13,3 +13,5 @@
 [Official Slack](https://join.slack.com/t/tsparticles/shared_invite/enQtOTcxNTQxNjQ4NzkxLWE2MTZhZWExMWRmOWI5MTMxNjczOGE1Yjk0MjViYjdkYTUzODM3OTc5MGQ5MjFlODc4MzE0N2Q1OWQxZDc1YzI)
 
 [Official Twitter](https://twitter.com/tsParticles)
+
+[Official Telegram](https://t.me/tsparticles)
