@@ -1,4 +1,4 @@
-# The Wiki has moved!
+# The Wiki has been moved!
 
 All the tsParticles wiki has been migrated to the documentation website that can be easily updated and maintained.
 
