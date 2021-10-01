@@ -4,7 +4,7 @@ All the tsParticles wiki has been migrated to the documentation website that can
 
 You can find all the documentation and wiki here
 
-[![preview](https://media.giphy.com/media/giXXSQoWhbEJQ9ZG5Y/giphy.gif)](https://particles.js.org)
+[![preview](https://media.giphy.com/media/giXXSQoWhbEJQ9ZG5Y/giphy.gif)](https://particles.js.org/docs)
 
 **Website**
 
