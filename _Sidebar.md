@@ -1,2 +1,13 @@
-- [Documentation and Wiki Website](https://particles.js.org)
-- [Official Website](https://particles.matteobruni.it)
+**Website**
+[Official Website](https://particles.js.org)
+
+**Docs**
+[Docs](https://particles.js.org/docs)
+
+**Social**
+
+[Official Discord](https://discord.gg/hACwv45Hme)
+
+[Official Slack](https://join.slack.com/t/tsparticles/shared_invite/enQtOTcxNTQxNjQ4NzkxLWE2MTZhZWExMWRmOWI5MTMxNjczOGE1Yjk0MjViYjdkYTUzODM3OTc5MGQ5MjFlODc4MzE0N2Q1OWQxZDc1YzI)
+
+[Official Twitter](https://twitter.com/tsParticles)
