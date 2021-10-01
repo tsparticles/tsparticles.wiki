@@ -6,4 +6,18 @@ You can find all the documentation and wiki here
 
 [![preview](https://media.giphy.com/media/giXXSQoWhbEJQ9ZG5Y/giphy.gif)](https://particles.js.org)
 
-**<https://particles.js.org>**
+**Website**
+
+[Official Website](https://particles.js.org)
+
+**Docs**
+
+[Docs](https://particles.js.org/docs)
+
+**Social**
+
+[Official Discord](https://discord.gg/hACwv45Hme)
+
+[Official Slack](https://join.slack.com/t/tsparticles/shared_invite/enQtOTcxNTQxNjQ4NzkxLWE2MTZhZWExMWRmOWI5MTMxNjczOGE1Yjk0MjViYjdkYTUzODM3OTc5MGQ5MjFlODc4MzE0N2Q1OWQxZDc1YzI)
+
+[Official Twitter](https://twitter.com/tsParticles)
